@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "date": "2026-12-05",
-  "notes": "New LUTs section: see every LUT on your own shot, and Apply puts it on a new adjustment layer above the clips. Whoosh SFX, overlays (Old film, borders) and film titles now come built in. Text titles can be dragged onto the timeline.",
+  "notes": "236 LUTs now come built in. New LUTs section: see every LUT on your own shot, and Apply puts it on a new adjustment layer above the clips. Whoosh SFX, overlays and film titles are built in too, and text titles can be dragged onto the timeline.",
   "url": "https://github.com/genxnayem-svg/Headstart-updates/releases/latest"
 }
